@@ -39,7 +39,7 @@ builder.Services.AddSwaggerGen(config =>
     }
 });
 ```
-Note that every project you use the `IncludeXmlComments` on you have to set the `GenerateDocumentationFile` flag in the project file to `true`
+Note that every project you use the `IncludeXmlComments` on you have to set the `GenerateDocumentationFile` flag in the project file to `true`  
 ![image](https://github.com/inur93/vormadal/assets/5747088/fc8c56a0-66d5-4138-b13a-91134cb2779f)
 
 # Extend generated documentation
