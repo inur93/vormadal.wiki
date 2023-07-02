@@ -46,6 +46,9 @@ Note that every project you use the `IncludeXmlComments` on you have to set the 
 Swashbuckle supports using the xml comments see the examples [here](https://learn.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-7.0&tabs=visual-studio#xml-comments)
 
 # Generate Client
+There are many tools to generate clients from OpenAPI definitions. A common one (if not the most common) is NSwag.  
+***Note that the documentation for the NPM package is not very detailed. Alternatively you can use the NswagStudio or one of the other alternatives mentioned on their [GitHub repo](https://github.com/RicoSuter/NSwag).***
+
 ## Using Visual Studio
 By default Visual Studio only supports creating C# and Typescript client if your project is a dotnet project.
 1. Right click on the project you want to add the client to and select `Add > Service Reference...`
@@ -73,4 +76,3 @@ npm install nswag --save-dev
 ```
 3. Run the script using `npm run api` this will generate a Typescript client in `src/api/ApiClient.ts`
 
-*** Note that the documentation for the NPM package is not very detailed. Alternatively you can use the NswagStudio or one of the other alternatives mentioned on their [GitHub repo](https://github.com/RicoSuter/NSwag).
